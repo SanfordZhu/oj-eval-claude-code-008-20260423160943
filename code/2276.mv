@@ -1,0 +1,57 @@
+# Hello World program for mov language
+# Output: Hello World!
+
+# Load ASCII values for 'H' (72)
+A<72
+O<A
+
+# 'e' (101)
+A<101
+O<A
+
+# 'l' (108)
+A<108
+O<A
+
+# 'l' (108)
+A<108
+O<A
+
+# 'o' (111)
+A<111
+O<A
+
+# ' ' (32)
+A<32
+O<A
+
+# 'W' (87)
+A<87
+O<A
+
+# 'o' (111)
+A<111
+O<A
+
+# 'r' (114)
+A<114
+O<A
+
+# 'l' (108)
+A<108
+O<A
+
+# 'd' (100)
+A<100
+O<A
+
+# '!' (33)
+A<33
+O<A
+
+# Newline (10)
+A<10
+O<A
+
+# Halt
+Z<1
